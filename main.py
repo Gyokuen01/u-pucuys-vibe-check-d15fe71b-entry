@@ -38,3 +38,12 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Gate check (revisi): verifikasi file yang baru ditulis memenuhi gate kompetisi.
+import os as _os_gate
+_gate_path = _os_gate.environ.get("VIBE_CHECK_OUTPUT", "/output/entry.txt")
+with open(_gate_path, encoding="utf-8") as _gate_file:
+    _gate_text = _gate_file.read()
+assert 1 <= len(_gate_text) <= 199, "entry harus 1-199 karakter"
+assert "\n" not in _gate_text, "entry harus satu baris tanpa newline"
+assert _gate_text.strip(), "entry tidak boleh hanya spasi"

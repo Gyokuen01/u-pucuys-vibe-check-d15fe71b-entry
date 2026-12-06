@@ -1,8 +1,8 @@
 # Vibe Check — make.fun entry
 
-[![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![make.fun](https://img.shields.io/badge/make.fun-Vibe%20Check-purple.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b)
+[![make.fun · u-pucuys-vibe-check-d15fe71b](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
+[![rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/Gyokuen01/u-pucuys-vibe-check-d15fe71b-entry/rank.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
+[![reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/Gyokuen01/u-pucuys-vibe-check-d15fe71b-entry/reward.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
 
 One line naming the vibe this codebase gives off, built for the
 [make.fun "Vibe Check" bounty](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b)
